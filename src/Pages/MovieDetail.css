@@ -1,0 +1,142 @@
+.detail-page {
+    padding: 100px 60px 60px 60px;
+    min-height: 100vh;
+}
+
+.detail-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.detail-back {
+    background-color: transparent;
+    border: 1px solid #333333;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+}
+
+.detail-back:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.detail-wrapper {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.detail-img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.detail-info {
+    flex: 1;
+}
+
+.detail-genre {
+    display: inline-block;
+    background-color: #e50914;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.detail-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.detail-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 25px;
+}
+
+.detail-description {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.detail-credits {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.detail-credits p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.detail-credits strong {
+    color: #ffffff;
+    margin-right: 8px;
+}
+
+.detail-btn {
+    padding: 14px 36px;
+    background-color: #e50914;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.detail-btn:hover {
+    background-color: #b20710;
+}
+
+.detail-btn-active {
+    background-color: #333333;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+    .detail-page {
+        padding: 100px 20px 40px 20px;
+    }
+
+    .detail-wrapper {
+        flex-direction: column;
+    }
+
+    .detail-img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .detail-title {
+        font-size: 28px;
+    }
+}

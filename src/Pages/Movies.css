@@ -1,0 +1,99 @@
+.movies-page {
+    padding: 100px 60px 60px 60px;
+    min-height: 100vh;
+}
+
+.movies-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.movies-search {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 20px;
+    display: block;
+    transition: border-color 0.3s ease;
+}
+
+.movies-search:focus {
+    border-color: #e50914;
+}
+
+.movies-search::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.movies-genres {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.genre-btn {
+    padding: 8px 20px;
+    background-color: transparent;
+    border: 1px solid #333333;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.genre-btn:hover {
+    border-color: #e50914;
+    color: #ffffff;
+}
+
+.genre-btn-active {
+    background-color: #e50914;
+    border-color: #e50914;
+    color: #ffffff;
+}
+
+.movies-count {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 25px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.movies-empty {
+    text-align: center;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 40px;
+}
+
+@media (max-width: 1024px) {
+    .movies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .movies-page {
+        padding: 100px 20px 40px 20px;
+    }
+
+    .movies-grid {
+        grid-template-columns: 1fr;
+    }
+}
